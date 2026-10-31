@@ -1,7 +1,7 @@
 # quicdrop
 
-Peer-to-peer file transfer on your local network, over QUIC instead of HTTP. One stream per
-file, resumable, with mDNS discovery.
+Peer-to-peer file transfer between devices over QUIC, with mDNS and UDP beacon discovery on
+the local link and direct addressing for LAN or tailnet peers.
 
 ```
 $ qd receive

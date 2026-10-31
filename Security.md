@@ -2,6 +2,8 @@
 
 - ECDSA P-256 identity, stored once; `device_id` is the blake3 fingerprint of the certificate.
 - Senders pin the receiver's fingerprint, so a spoofed device id fails the handshake.
+- A target added by hostname or IP has no pinned fingerprint, so that connection trusts the
+  certificate it is offered. Sending to a device id keeps the pin.
 - The receiver approves or rejects every offer before touching the disk.
 - Sender-supplied names are relative paths: `..` is stripped, existing files are not
   overwritten.

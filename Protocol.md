@@ -28,7 +28,8 @@ A chunk is acked as soon as it is written; the last ack settles the whole-file d
 
 ## Discovery
 
-mDNS and a UDP beacon run in parallel.
+mDNS and a UDP beacon run in parallel. Both stay on the local link, so tailnet peers are
+addressed directly by hostname or IP instead.
 
 ## Why QUIC
 
