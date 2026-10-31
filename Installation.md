@@ -22,7 +22,8 @@ From the [releases page](https://github.com/mrrizkin/quicdrop/releases):
 
 ## Arch and derivatives
 
-`quicdrop-bin` (prebuilt) or `quicdrop` (built from source), both from the AUR.
+AUR recipes for `quicdrop-bin` (prebuilt) and `quicdrop` (built from source) live under
+`packaging/aur`.
 
 ## Desktop dependencies
 
